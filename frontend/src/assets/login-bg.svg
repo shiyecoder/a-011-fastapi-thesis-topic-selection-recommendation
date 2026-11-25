@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <!-- 深蓝商业渐变背景 -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b2547"/>
+      <stop offset="55%" stop-color="#103a73"/>
+      <stop offset="100%" stop-color="#1677ff"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.2" cy="0.3" r="0.4">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.85" cy="0.85" r="0.4">
+      <stop offset="0%" stop-color="#13c2c2" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#13c2c2" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#ffffff" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <rect width="1600" height="900" fill="url(#glow1)"/>
+  <rect width="1600" height="900" fill="url(#glow2)"/>
+
+  <!-- 多边形装饰 -->
+  <g opacity="0.18" fill="none" stroke="#ffffff" stroke-width="1">
+    <polygon points="120,160 260,90 380,180 320,330 160,310"/>
+    <polygon points="1280,120 1430,170 1480,310 1360,380 1240,290"/>
+    <polygon points="200,640 360,580 470,700 380,820 220,790"/>
+    <polygon points="1100,640 1280,600 1420,700 1340,840 1180,830"/>
+  </g>
+
+  <!-- 漂浮节点（论文/数据可视化感） -->
+  <g fill="#ffffff" opacity="0.55">
+    <circle cx="180" cy="200" r="4"/><circle cx="320" cy="150" r="3"/><circle cx="440" cy="240" r="5"/>
+    <circle cx="1280" cy="180" r="4"/><circle cx="1380" cy="120" r="3"/><circle cx="1460" cy="240" r="5"/>
+    <circle cx="240" cy="700" r="4"/><circle cx="360" cy="640" r="3"/><circle cx="480" cy="760" r="5"/>
+    <circle cx="1180" cy="700" r="4"/><circle cx="1320" cy="640" r="3"/><circle cx="1440" cy="780" r="5"/>
+  </g>
+  <g stroke="#ffffff" stroke-width="0.6" opacity="0.25" fill="none">
+    <line x1="180" y1="200" x2="320" y2="150"/><line x1="320" y1="150" x2="440" y2="240"/>
+    <line x1="1280" y1="180" x2="1380" y2="120"/><line x1="1380" y1="120" x2="1460" y2="240"/>
+    <line x1="240" y1="700" x2="360" y2="640"/><line x1="360" y1="640" x2="480" y2="760"/>
+    <line x1="1180" y1="700" x2="1320" y2="640"/><line x1="1320" y1="640" x2="1440" y2="780"/>
+  </g>
+
+  <!-- 中央大号毕业帽 + 书本图标 -->
+  <g transform="translate(800 460)" opacity="0.85">
+    <!-- 光环 -->
+    <circle r="240" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-dasharray="4 8"/>
+    <circle r="310" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-dasharray="2 12"/>
+
+    <!-- 书本 -->
+    <g transform="translate(0 60)">
+      <path d="M-160 0 Q0 -40 160 0 L160 60 Q0 20 -160 60 Z" fill="#1d4ed8" opacity="0.85"/>
+      <path d="M-160 0 Q0 -40 160 0 L160 60 Q0 20 -160 60 Z" fill="none" stroke="#ffffff" stroke-opacity="0.6"/>
+      <path d="M0 -28 V52" stroke="#ffffff" stroke-opacity="0.4"/>
+      <!-- 书页文字行 -->
+      <g stroke="#ffffff" stroke-opacity="0.35" stroke-width="1">
+        <line x1="-130" y1="6" x2="-30" y2="-4"/>
+        <line x1="-130" y1="22" x2="-30" y2="12"/>
+        <line x1="-130" y1="38" x2="-30" y2="28"/>
+        <line x1="30" y1="-4" x2="130" y2="6"/>
+        <line x1="30" y1="12" x2="130" y2="22"/>
+        <line x1="30" y1="28" x2="130" y2="38"/>
+      </g>
+    </g>
+
+    <!-- 毕业帽 -->
+    <g transform="translate(0 -30)">
+      <polygon points="-130,0 0,-60 130,0 0,60" fill="#0b2547" stroke="#ffffff" stroke-opacity="0.8" stroke-width="2"/>
+      <polygon points="-80,15 80,15 60,60 -60,60" fill="#103a73" stroke="#ffffff" stroke-opacity="0.7"/>
+      <circle cx="0" cy="-60" r="6" fill="#ffd666"/>
+      <path d="M0 -60 Q40 -20 50 30" stroke="#ffd666" stroke-width="3" fill="none"/>
+      <circle cx="50" cy="32" r="5" fill="#ffd666"/>
+    </g>
+  </g>
+
+  <!-- 装饰文字 -->
+  <g font-family="Microsoft YaHei, sans-serif" fill="#ffffff" opacity="0.18">
+    <text x="60" y="60" font-size="20" letter-spacing="6">THESIS · RECOMMENDATION · SYSTEM</text>
+    <text x="60" y="870" font-size="14" letter-spacing="3">AI · Big Data · Knowledge Graph · Collaborative Filtering</text>
+    <text x="1080" y="870" font-size="14" letter-spacing="3">毕业论文选题智能推荐平台</text>
+  </g>
+
+  <!-- 右侧柱状图微缩 -->
+  <g transform="translate(1320 540)" opacity="0.4">
+    <rect x="0" y="60" width="14" height="40" fill="#ffffff"/>
+    <rect x="22" y="30" width="14" height="70" fill="#ffd666"/>
+    <rect x="44" y="50" width="14" height="50" fill="#ffffff"/>
+    <rect x="66" y="10" width="14" height="90" fill="#13c2c2"/>
+    <rect x="88" y="40" width="14" height="60" fill="#ffffff"/>
+    <line x1="-4" y1="100" x2="106" y2="100" stroke="#ffffff" stroke-opacity="0.6"/>
+  </g>
+  <!-- 左侧折线图微缩 -->
+  <g transform="translate(180 540)" opacity="0.4" fill="none" stroke="#ffffff" stroke-width="2">
+    <polyline points="0,80 25,60 50,70 75,40 100,55 125,20"/>
+    <line x1="0" y1="100" x2="130" y2="100" stroke-opacity="0.6"/>
+    <g fill="#ffd666" stroke="none">
+      <circle cx="0" cy="80" r="3"/><circle cx="25" cy="60" r="3"/><circle cx="50" cy="70" r="3"/>
+      <circle cx="75" cy="40" r="3"/><circle cx="100" cy="55" r="3"/><circle cx="125" cy="20" r="3"/>
+    </g>
+  </g>
+</svg>

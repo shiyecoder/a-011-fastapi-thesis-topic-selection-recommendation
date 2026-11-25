@@ -1,0 +1,127 @@
+/* 登录/注册公共样式 */
+.auth-page {
+  position: fixed; inset: 0; overflow: auto;
+  font-family: 'Microsoft YaHei', 'PingFang SC', system-ui, sans-serif;
+  padding: 4vh 0 48px;
+  box-sizing: border-box;
+}
+
+.bg {
+  position: fixed; inset: 0; z-index: 0;
+  background: url('@/assets/login-bg.svg') center/cover no-repeat;
+  animation: bgZoom 24s ease-in-out infinite alternate;
+}
+.overlay {
+  position: fixed; inset: 0; z-index: 0;
+  background: linear-gradient(120deg, rgba(11,37,71,0.35) 0%, rgba(22,119,255,0.05) 100%);
+}
+@keyframes bgZoom {
+  from { transform: scale(1); }
+  to   { transform: scale(1.06); }
+}
+
+.auth-wrap {
+  position: relative; z-index: 1;
+  width: min(1180px, 92vw);
+  min-height: calc(92vh - 48px);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 0;
+  align-items: stretch;
+  background: rgba(255,255,255,0.04);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.28);
+}
+
+/* 左侧品牌 */
+.brand {
+  padding: 56px 48px;
+  color: #fff;
+  display: flex; flex-direction: column;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(19,194,194,.25) 0%, transparent 60%),
+    linear-gradient(160deg, rgba(11,37,71,.85) 0%, rgba(22,119,255,.55) 100%);
+}
+.logo-row {
+  display: flex; align-items: center; gap: 10px; font-weight: 600; opacity: .95;
+}
+.logo-text { font-size: 15px; letter-spacing: 1px; }
+.brand-title {
+  margin: 38px 0 18px; font-size: 38px; font-weight: 700; line-height: 1.35; letter-spacing: 1px;
+}
+.brand-title .hl {
+  background: linear-gradient(90deg, #ffd666, #13c2c2);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  padding: 0 4px;
+}
+.brand-sub { opacity: .82; line-height: 1.85; font-size: 14px; }
+.features { list-style: none; padding: 0; margin: 32px 0 0; }
+.features li {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 0; border-top: 1px dashed rgba(255,255,255,.18);
+  font-size: 14px; opacity: .9;
+}
+.features li:first-child { border-top: none; }
+
+/* 右侧表单 */
+.form-panel {
+  background: #fff;
+  padding: 56px 48px 40px;
+  display: flex; flex-direction: column; justify-content: center;
+}
+.form-header { margin-bottom: 24px; }
+.form-header .tag {
+  display: inline-block; padding: 2px 10px;
+  font-size: 12px; letter-spacing: 3px; color: #1677ff;
+  background: #e6f1ff; border-radius: 4px; margin-bottom: 12px;
+}
+.form-header h2 { margin: 0 0 6px; font-size: 26px; color: #1d2939; }
+.form-header p { margin: 0; color: #5a6675; font-size: 13px; }
+
+.login-form { margin-top: 8px; }
+.login-form :deep(.el-input__wrapper) {
+  border-radius: 8px; box-shadow: 0 0 0 1px #dfe3ea inset;
+  background: #f7f9fc;
+}
+.login-form :deep(.el-input__wrapper:hover) { box-shadow: 0 0 0 1px #1677ff inset; }
+.login-form :deep(.el-input__wrapper.is-focus) {
+  box-shadow: 0 0 0 1px #1677ff inset; background: #fff;
+}
+
+.submit-btn {
+  width: 100%; height: 44px; margin-top: 8px;
+  background: linear-gradient(90deg, #1677ff, #0e5fd1);
+  border: none; font-size: 15px; letter-spacing: 4px; border-radius: 8px;
+  box-shadow: 0 8px 18px rgba(22,119,255,.35);
+  transition: transform .15s;
+}
+.submit-btn:hover { transform: translateY(-1px); }
+
+.form-foot { margin-top: 18px; font-size: 13px; color: #5a6675; text-align: center; }
+.form-foot a { color: #1677ff; margin-left: 6px; text-decoration: none; font-weight: 600; }
+.form-foot a:hover { text-decoration: underline; }
+
+.hint {
+  margin-top: 18px; padding: 10px 12px;
+  background: #f3f7ff; border: 1px dashed #b8d4ff; border-radius: 6px;
+  font-size: 12px; color: #5a6675;
+}
+.hint b { color: #1677ff; }
+
+.copyright {
+  position: fixed; bottom: 14px; left: 0; right: 0; text-align: center;
+  color: rgba(255,255,255,0.7); font-size: 12px; letter-spacing: 1px;
+  z-index: 1;
+}
+
+/* 响应式 */
+@media (max-width: 900px) {
+  .auth-wrap { grid-template-columns: 1fr; width: 92vw; min-height: 0; }
+  .brand { padding: 36px 28px; }
+  .brand-title { font-size: 28px; }
+  .form-panel { padding: 32px 28px; }
+}
